@@ -17,7 +17,7 @@ Nós temos cultos nas quartas e sextas das 19:45 até às 21:10. Aos domingos, n
 Neste momento é somente um protótipo, algo que não irei compartilhar (apesar do repositório estar público no GitHub) pois quero desenvolver com calma e sem pressão este sistema. 
 
 ## Objetivo
-Essa é a parte mais simples pois a ideia é simples. Quero fazer um CRUD onde poderemos "cadastrar" um evento seja ensaio ou ensinamentos bíblicos. Nesta parte, o iremos colocar a data, o tempo que iremos usar, os participantes, os instrumentos, as músicas e etc. 
+Essa é a parte mais simples pois a ideia é simples. Quero fazer um CRUD onde poderemos "cadastrar" um evento seja ensaio ou ensinamentos bíblicos. Nesta parte, iremos colocar a data, o tempo que iremos usar, os participantes, os instrumentos, as músicas e etc. 
 Essa será a primeira versão do sistema/aplicativo.
 
 ## Ferramentas 
@@ -25,7 +25,7 @@ Irei usar para desenvolver esse projeto as seguintes "ferramentas":
 
 Linguagem de programação: Java
 IDE: VS Code 
-IA: CLaude Code (mas não irei pedir código pronto, você vai perceber ao ver o código kkkk)
+IA: Claude Code (mas não irei pedir código pronto, você vai perceber ao ver o código kkkk)
 
 ## Desenvolvedor
 Eu mesmo, Matheus Cabral. Estou programando vai fazer 2 anos e quero sair do "mais do mesmo" e começar a pensar em coisas mais avançadas.
