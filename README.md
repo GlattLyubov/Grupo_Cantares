@@ -4,13 +4,13 @@
 Meu nome é Matheus, já faz um tempo que congrego na igreja Deus Eterno e faço parte do grupo de louvor Cantares. Nós começamos a tocar juntos já faz quase 1 mês (este registro é do final do ano de 2026) e eu percebi que o grupo precisava de uma organização melhor para agendar os dias de ensaio geral, ensinamentos bíblicos e etc. Este sistema tem o objetivo de melhorar essa questão.
 
 ### Integrantes do Grupo:
-Matheus (eu)    - baixista
-Leo             - baterista
-Maurílio        - tecladista
-Yago (líder)    - guitarrista e vocalista
-Beatriz         - vocalista
-Mel             - vocalista
-Kaique          - vocalista
+* Matheus (eu)    - baixista
+* Leo             - baterista
+* Maurílio        - tecladista
+* Yago (líder)    - guitarrista e vocalista
+* Beatriz         - vocalista
+* Mel             - vocalista
+* Kaique          - vocalista
 
 Nós temos cultos nas quartas e sextas das 19:45 até às 21:10. Aos domingos, nosso culto é no período da manhã das 09:00 até às 10:30. Durante a semana basicamente não temos tempo para ensaiar pois o culto acaba um pouco tarde e nas sextas, o Yago trabalha. Em raros momentos ensaiamos e estudamos a Palavra juntos. Essa é a razão de pela qual estou desenvolvendo este sistema.
 
